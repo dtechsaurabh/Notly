@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notly</string>
+    <string name="app_subtitle">Notes &amp; Reminders</string>
+    <string name="developer_name">DTechSaurabh</string>
+    <string name="developer_credit">by %1$s</string>
+</resources>

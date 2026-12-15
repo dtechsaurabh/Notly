@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Notly brand palette (mirrors ui/theme/Color.kt) -->
+
+    <!-- Blue background & wave gradients -->
+    <color name="notly_cyan_highlight">#FF00B8FF</color>
+    <color name="notly_royal_blue">#FF0066FF</color>
+    <color name="notly_deep_navy">#FF061F6E</color>
+    <color name="notly_light_wave">#FF38BDF8</color>
+    <color name="notly_secondary_wave">#FF0284C7</color>
+    <color name="notly_deep_wave">#FF04195C</color>
+    <color name="notly_deep_wave_mid">#FF0A369D</color>
+    <color name="notly_deep_wave_bright">#FF1D4ED8</color>
+    <color name="notly_deep_wave_base">#FF041857</color>
+    <color name="notly_glass_border">#FF7DD3FC</color>
+
+    <!-- Gold / amber accents -->
+    <color name="notly_pale_gold">#FFFEF08A</color>
+    <color name="notly_light_gold">#FFFDE047</color>
+    <color name="notly_accent_gold">#FFFACC15</color>
+    <color name="notly_accent_amber">#FFF59E0B</color>
+    <color name="notly_warm_amber">#FFF97316</color>
+    <color name="notly_burnt_orange">#FFEA580C</color>
+    <color name="notly_bell_shadow">#FF9A3412</color>
+
+    <!-- White notepad & surfaces -->
+    <color name="notly_surface_white">#FFFFFFFF</color>
+    <color name="notly_surface_off_white">#FFF8FAFC</color>
+    <color name="notly_surface_ice_blue">#FFF1F6FC</color>
+    <color name="notly_soft_blue">#FFDCE7F5</color>
+    <color name="notly_shaded_white">#FFC8DAF0</color>
+    <color name="notly_border">#FFCBD8EA</color>
+
+    <!-- Metallic binder rings -->
+    <color name="notly_metal_light">#FFCBD8EA</color>
+    <color name="notly_metal_medium">#FF7B93B4</color>
+    <color name="notly_metal_dark">#FF536B8E</color>
+    <color name="notly_deep_shadow">#FF091E42</color>
+
+    <!-- Developer credit -->
+    <color name="notly_dev_credit_start">#FF7DD3FC</color>
+    <color name="notly_dev_credit_middle">#FFE0F2FE</color>
+    <color name="notly_dev_credit_end">#FF38BDF8</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
