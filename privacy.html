@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Notly (Notes &amp; Reminders)</title>
+  <meta name="description" content="Privacy Policy for Notly – Notes &amp; Reminders (com.dtechsaurabh.notly) by DTechSaurabh. Offline-first Android notes, checklists, reminders, and QR scanner." />
+  <style>
+    :root {
+      --bg-page: #F1F6FC;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F8FAFC;
+      --border-light: #CBD8EA;
+      --text-primary: #091E42;
+      --text-secondary: #334E68;
+      --text-muted: #536B8E;
+      --cyan: #00B8FF;
+      --royal: #0066FF;
+      --navy: #061F6E;
+      --amber: #F59E0B;
+      --gold: #FACC15;
+      --orange: #EA580C;
+      --radius-card: 18px;
+      --radius-pill: 10px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-page: #041336;
+        --bg-surface: #071D4E;
+        --bg-subtle: #0A2561;
+        --border-light: #1E3A8A;
+        --text-primary: #F8FAFC;
+        --text-secondary: #DCE7F5;
+        --text-muted: #93C5FD;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--cyan) 0%, var(--royal) 52%, var(--navy) 100%);
+      color: #FFFFFF;
+      padding: 44px 20px 56px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0 auto;
+      max-width: 620px;
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .accent-bar {
+      height: 4px;
+      width: 96px;
+      margin: 18px auto 0;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--amber), var(--gold), var(--orange));
+    }
+
+    .container {
+      max-width: 820px;
+      margin: -32px auto 48px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-card);
+      padding: 28px 28px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 24px rgba(6, 31, 110, 0.06);
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 1.6rem;
+      }
+      .card {
+        padding: 20px 18px;
+      }
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .meta-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-pill);
+      padding: 12px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .meta-value {
+      display: block;
+      margin-top: 2px;
+      font-weight: 600;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    p:last-child, ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      padding: 1px 6px;
+      border-radius: 6px;
+      color: var(--text-primary);
+    }
+
+    a {
+      color: var(--royal);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      a {
+        color: #7DD3FC;
+      }
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .highlight-box {
+      background: var(--bg-subtle);
+      border-left: 4px solid var(--amber);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 12px 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      padding: 12px 16px 36px;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="badge">Privacy Policy</div>
+      <h1>Notly – Notes &amp; Reminders</h1>
+      <p>Offline-first Android notes, inline checklists, reminders, and QR code scanner built by DTechSaurabh.</p>
+      <div class="accent-bar" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-label="App overview">
+      <h2>App &amp; Policy Details</h2>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="meta-label">Application</span>
+          <span class="meta-value">Notly – Notes &amp; Reminders</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Package ID</span>
+          <span class="meta-value"><code>com.dtechsaurabh.notly</code></span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Developer</span>
+          <span class="meta-value">DTechSaurabh</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">December 15, 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>1. Offline-First &amp; No Developer Data Collection</h2>
+      <div class="highlight-box">
+        <strong>Summary:</strong> Notly is designed to work offline on your device. DTechSaurabh does not operate backend servers to collect, store, sell, or share your personal notes, reminders, or scan history.
+      </div>
+      <p>
+        All content you create or manage in Notly—including note titles, text blocks, checklist items, categories, favorite/pin states, reminders, theme settings, and QR scan history—is stored locally on your Android device.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. How Data Is Stored &amp; Retained</h2>
+      <ul>
+        <li><strong>Local Device Storage:</strong> Notes, reminders, theme preferences (<code>SYSTEM</code>, <code>LIGHT</code>, <code>DARK</code>), and QR scan history (up to 30 recent scans) are saved locally in internal app storage (<code>SharedPreferences</code> file <code>notly_store</code>) and preserved across app restarts, reboots, and updates.</li>
+        <li><strong>Data Deletion:</strong> You can delete individual notes or reminders, clear completed reminders, clear QR scan history, or use <strong>Reset all data</strong> in Settings to wipe local notes, reminders, and preferences. Uninstalling Notly or clearing app data in Android settings removes locally stored app data.</li>
+        <li><strong>Backups:</strong> If you enable Android device or cloud backup features provided by your device manufacturer or Google account, standard Android backup behavior applies according to your device settings.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Permissions &amp; On-Device Features</h2>
+      <ul>
+        <li><strong>Camera (QR Scanner):</strong> When you open the QR Scanner tab and grant camera permission, the camera preview runs locally while the tab is visible and no result is displayed, using CameraX and ML Kit on-device barcode decoding. Scanned content is processed locally and is never uploaded to developer servers. Manual text entry and saved scan history remain usable even without camera permission.</li>
+        <li><strong>Notifications &amp; Alarms:</strong> Pending reminders use local notifications and alarms (scheduled 2 minutes before and at the due time) so you receive alerts on your device.</li>
+        <li><strong>User-Initiated External Actions:</strong> Actions such as opening a scanned website URL, searching the web, sending an email or SMS, dialing a phone number, adding a contact, opening Wi-Fi settings, or sharing content only happen when you explicitly tap an action in the app. Those actions hand off to the corresponding app or service you choose and are governed by that target app's or provider's own privacy policy.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Third-Party Services &amp; Tracking</h2>
+      <p>
+        Notly does not include third-party advertising networks or behavioral analytics SDKs operated by DTechSaurabh. On-device QR decoding uses Google ML Kit barcode scanning libraries integrated into the Android build.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Children’s Privacy</h2>
+      <p>
+        Notly does not knowingly collect personal information from children or anyone else through developer servers. Because notes and reminders are created and kept locally on the user's device, parents or guardians manage the device and any content stored within it.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>
+        This Privacy Policy may be updated from time to time as Notly evolves. Any updates will be published at this URL with a revised effective date.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Source Code &amp; Contact</h2>
+      <p>
+        You can view the Notly project repository on GitHub at <a href="https://github.com/dtechsaurabh/Notly" target="_blank" rel="noopener noreferrer">https://github.com/dtechsaurabh/Notly</a> or open an issue there if you have questions about this Privacy Policy.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Notly – Notes &amp; Reminders by DTechSaurabh &bull; Hosted at <code>https://dtechsaurabh.github.io/Notly/privacy.html</code>
+  </footer>
+</body>
+</html>
